@@ -1,6 +1,6 @@
 # KiCad PCB Design Portfolio
 
-A collection of **9 manufacturing-ready 2-layer and 4-layer PCB designs** created in **KiCad**, verified with Design Rules Checker (DRC), and packaged with fabrication outputs.
+A collection of **10 manufacturing-ready 2-layer and 4-layer PCB designs** created in **KiCad**, verified with Design Rules Checker (DRC), and packaged with fabrication outputs.
 
 ## Standard Deliverables per Project
 Each project folder includes:
@@ -22,4 +22,4 @@ Each project folder includes:
 | 07 | [07-Sensor-Relay-Controller](./07-Sensor-Relay-Controller) | Wireless MCU sensor and relay switching controller |
 | 08 | [08-LM2596-5V-Buck](./08-LM2596-5V-Buck) | LM2596 5V step-down switching regulator |
 | 09 | [09-5V-Power-Supply](./09-5V-Power-Supply) | Regulated 5V DC power supply stage |
-| 10 | 10-Industrial-RS-485-Controller *(Uploading)* | Industrial RS-485 transceiver & isolated communication node (final DRC & Gerbers in progress) |
+| 10 | [10-Industrial-RS-485-Controller](./10-Industrial-RS-485-Controller) | Industrial RS-485 transceiver & communication node |
